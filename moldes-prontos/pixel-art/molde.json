@@ -1,0 +1,10 @@
+{
+  "nome": "pixel-art",
+  "origem": "pronto",
+  "regras": "- tudo em pixel art: sprites com pixels grandes, sem anti-aliasing, paleta curta e saturada\n- dois climas: luta (golpes, tremor de tela, números de dano) ou fofo (corações, pulinhos, brilhos)\n- movimento em passos (poucos quadros por segundo), como videogame antigo\n- textos em fonte pixelada, com contorno\n- sons de 8 bits nos golpes e nas transições\n- cortes rápidos, transição em blocos de pixel",
+  "codigo": "graficos/sharingan-reels/Estilos.tsx (Luta, Fofo)",
+  "criado": "2026-10-28T00:00:00.000Z",
+  "atualizado": "2026-10-28T00:00:00.000Z",
+  "modo": "pixel-art",
+  "cinema": "pixel-rpg"
+}

@@ -1,0 +1,16 @@
+{
+  "descricao": "Motion de site e aplicativo (SaaS): fundo branco com grade suave e brilho azul, texto que entra letra a letra com desfoque, câmera que aproxima e freia longo, interface com botão, cursor que clica e painel que se preenche.",
+  "fundo": "cor",
+  "cor_fundo": "#f4f5f8",
+  "cor_texto": "#14161c",
+  "cor_destaque": "#2f6bff",
+  "cor_legenda": "#14161c",
+  "fonte": "Barlow",
+  "fonte_destaque": "Barlow",
+  "destaque_italico": false,
+  "legenda": false,
+  "vinheta": 0,
+  "grao": 0,
+  "animacao_texto": "desfoca",
+  "zoom_pessoa": 1.05
+}

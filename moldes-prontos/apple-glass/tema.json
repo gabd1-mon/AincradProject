@@ -1,0 +1,16 @@
+{
+  "descricao": "Fundo branco limpo com emojis e ícones estilo Apple (3D/glass) que ilustram cada palavra da fala, um por cena, entrando com pop/escala, com zooms rápidos e blur de movimento, sem texto grande nem vinheta.",
+  "fundo": "cor",
+  "cor_fundo": "#fdfdfd",
+  "cor_texto": "#48393a",
+  "cor_destaque": "#dbb54b",
+  "cor_legenda": "#48393a",
+  "fonte": "Arial",
+  "fonte_destaque": "Barlow",
+  "destaque_italico": false,
+  "legenda": false,
+  "vinheta": 0,
+  "grao": 0,
+  "animacao_texto": "escala",
+  "zoom_pessoa": 1
+}

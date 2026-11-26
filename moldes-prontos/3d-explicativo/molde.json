@@ -1,0 +1,57 @@
+{
+  "nome": "3d-explicativo",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- O VÍDEO É DO BICHO DO ELENCO: ele aparece em toda cena com animal. Outro bicho só entra na cena em que a fala cita ele (como o cavalo e a cascavel na referência). Nunca um bicho no lugar de outro.\n- Cada frase (ou pedaço dela) vira UMA imagem literal do que ela diz, como na referência \"Você é um animal!\": \"três dias sem beber\" → o sol passando (hora dia_para_noite); \"a água some\" → chão seco sem o animal; \"orelhas cheias de veias\" → close das orelhas com destaque; \"bate a pedra na castanha\" → acao bater; \"o jovem observa os adultos\" → filhote junto e acao olhar. Nada aparece sem a fala pedir.\n- TODA frase tem imagem, inclusive a ideia abstrata: inteligente/esperto/pensar → raiox + orgao cerebro (o cérebro acende na cabeça); ferramenta → objeto3d ferramentas; pesquisadores/cientistas → objeto3d pessoa + pessoas=true (pode ser cena sem o bicho, camera chao_sem_animal); tradição/civilização/ancestrais → coroa; estudar/aprender → livro; invenção/ideia → lampada; tempo/anos → ampulheta.\n- Número da fala com unidade (3 mil anos, 30 litros, 18 horas) vira contador animado (dados.contador {valor, sufixo}) além do rótulo.\n- Metáfora \"você é um/uma X\" (faculdade de engenharia, rei da floresta): o bicho SE TRANSFORMA nela com veste (capelo, coroa), com brilho, na cena exata da metáfora.\n- Lugar famoso citado vira o cenário reconhecível dele (Serra da Capivara → cenario serra_da_capivara: paredões vermelhos e pinturas rupestres), com camera afasta.\n- Ritmo como a referência (cerca de 2 a 4 s por cena), mas sem cortar à toa: uma ideia, uma cena; só divide quando a fala muda de imagem.\n- A metáfora da fala vira rótulo amarelo curto (1 a 3 palavras: TANQUE DE RESERVA, RADIADOR, MARTELO, FACULDADE) na cena exata em que a fala diz a metáfora, junto da parte ou do objeto que ela explica (close + destaque, ou objeto3d).\n- Ação do bicho = o verbo da fala: anda/caminha → andar; corre/foge → galopar; come/mastiga/bebe → comer; bate/quebra/usa pedra → bater; senta/descansa → sentar; observa/olha/aprende vendo → olhar; para/encara → parado. Só as ações que o bicho sabe fazer (ELENCO).\n- Parte do corpo que a fala explica: close dessa parte + destaque nela (mãos → close_maos, cabeça/olhos/cérebro → close_cabeca, orelhas → close_orelhas, patas/cascos → close_cascos, chifres → close_chifres, costas → close_costas), e a cena dura a explicação inteira.\n- O lugar é o habitat real do bicho (o do ELENCO) ou o lugar que a fala cita: cenario dele + camera afasta para mostrar o lugar quando a fala fala dele.\n- Câmera sempre em movimento e trocando a cada cena: nunca a mesma camera duas vezes seguidas; alterne close e aberto (frente de baixo, de costas, lateral, órbita, aérea). Respiros sem o animal (chao_sem_animal, ceu_sol_lua) só quando a fala fala do lugar, do tempo ou do céu.\n- hora (tarde, noite, dia_para_noite) quando a fala fala de tempo passando (dias, horas, anos, noite) ou para marcar a virada.\n- Raio X só quando a fala explica um órgão (raiox + orgao); nunca transparente sem contexto.\n- Defender/disputar/brigar → dois animais se enfrentando (briga=true); filhote/jovem → filhote junto; carregar peso → carga no lombo.\n- Legenda de uma palavra por vez, branca e em negrito, com sombra, no terço inferior (automática).\n- PERSONAGENS com cor: quando a fala separa dois do mesmo bicho (o cervo preto e o amigo castanho), cada um é um personagem do ELENCO com a cor dele, e a cor é a mesma em TODO o vídeo. Preto = tom bem escuro que ainda se vê.\n- Comparação, \"vocês\", \"os dois\", o amigo junto → os dois lado a lado (companheiro, camera dupla) e o sinal: = (mesma espécie, iguais) ou ≠ (diferentes).\n- Mudança de cor ou aparência contada na fala (\"parece que foi mergulhado num balde de tinta\") → efeito tinta: o bicho começa normal e o balde vira em cima dele.\n- Pesquisadores, cientistas, fotos, registros, \"documentaram\" → objeto3d pessoa + pessoas + efeito foto (os pesquisadores fotografando o bicho).\n- Continente, país ou região citada (\"da América do Sul\", \"do Pantanal\") → mapa com o pino de GPS no lugar; \"os dois vivem no mesmo lugar\" → efeito gps em cima dos dois.\n- Raro, único, um em mil → bando ao fundo (os outros com a cor normal) com o personagem diferente no meio + rótulo RARO.\n- evitar: texto longo ou parado na tela; plano parado mais de 3 s sem mudar câmera ou movimento; rótulo fora da área segura vertical ou sobre o rosto do animal; cores dessaturadas ou filtros pesados.",
+  "aprendido": {
+    "faz": [
+      "Cenário 3D low-poly de deserto, com céu azul, cactos e chão rachado, e cortes a cada 2 s, em média.",
+      "Legenda de uma palavra por vez, branca e em negrito, com sombra, centralizada no terço inferior.",
+      "Rótulos amarelos curtos e inclinados (ex.: RADIADOR, FREIO DE MÃO) aparecem sobre o objeto que ilustram.",
+      "O burro vira um raio-X azul translúcido, com órgãos em laranja, para explicar o corpo (veias, intestino, reserva de água).",
+      "Câmeras variadas: close nos cascos e na cabeça, travelling com motion blur, tomadas aéreas e ciclo de dia para noite com sol e lua."
+    ],
+    "acerta": [
+      "A metáfora visual literal de cada fala prende a atenção (panela, freio de mão, bota de trilha).",
+      "O ritmo rápido e a variação de enquadramento, entre close e plano aberto, evitam a monotonia.",
+      "A paleta de azul e areia tem contraste forte e o animal fica sempre legível.",
+      "A legenda de uma palavra por vez mantém o ritmo e a leitura."
+    ],
+    "evitar": [
+      "Texto longo ou parado na tela, que quebra o ritmo palavra a palavra.",
+      "Cores dessaturadas ou filtros pesados, que apagam o contraste entre céu azul e areia.",
+      "Planos estáticos com mais de 3 s sem mudança de câmera ou de motion.",
+      "Colocar legenda ou rótulo fora da área segura vertical, ou sobre o rosto do animal.",
+      "Raio X só quando a fala explica um órgão (raiox + orgao); nunca transparente sem contexto.",
+      "Ilustrar literal o que a fala diz: cargas pesadas → carga no lombo; Nordeste → cenário sertão e câmera que se afasta mostrando a seca; patas/orelhas → close nelas com o anel de destaque.",
+      "Trocar de cena só no fim da frase; cenas de 3 a 8 s (a maioria 3 a 5 s) para dar tempo de entender.",
+      "Som de passos ou cascos dos animais: ficou ruim; só a voz do bicho, baixinho, quando a fala pede."
+    ]
+  },
+  "codigo": "kit universal: peça lv_animal3d (graficos/moldes/livre/Animal3D.tsx) + tema.json; prévia em graficos/previas/Previas.tsx",
+  "referencias": [
+    {
+      "formato": "1088x1936",
+      "duracao_s": 85.461,
+      "cortes_por_min": 23.87,
+      "plano_mediana_s": 2.25,
+      "brilho": 140
+    }
+  ],
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-11-01T11:41:48.513Z",
+  "modelos3d": "o bicho do vídeo e o que a fala cita (ELENCO): cada modelo é achado e baixado só para aquele vídeo (catálogo ou internet, o exato ou um parecido de verdade)",
+  "pecas": [
+    "lv_animal3d"
+  ],
+  "ritmo": {
+    "cena_min_s": 2,
+    "cena_max_s": 4.5,
+    "alvo": "2 a 4 s",
+    "corte": "oracao"
+  },
+  "transicoes": [
+    "corte",
+    "zoom"
+  ]
+}

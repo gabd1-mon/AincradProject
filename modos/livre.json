@@ -1,0 +1,139 @@
+{
+  "nome": "livre",
+  "descricao": "Kit universal dos moldes criados de uma referência: tipografia cinética, palavra solta, neon, a pessoa falando, número e animal 3D, com as cores, fontes e animações da ficha do molde (tema.json).",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30
+  },
+  "perfil_estilo": null,
+  "perfil_canal": null,
+  "composicao": "estilo-livre",
+  "trilhas": "trilhas",
+  "avaliacao": {
+    "lufs": -14,
+    "lufs_tolerancia": 1,
+    "pico_max_dbtp": -1,
+    "ampliacao_max": 2.5,
+    "graficos_por_min": [
+      4,
+      45
+    ],
+    "efeitos_por_min": [
+      0,
+      40
+    ],
+    "transicoes_por_min": [
+      4,
+      40
+    ],
+    "max_plano_clipe_s": 3
+  },
+  "graficos": {
+    "modelos": [
+      "lv_tipografia",
+      "lv_palavra",
+      "lv_neon",
+      "lv_pessoa",
+      "lv_numero",
+      "lv_animal3d"
+    ]
+  },
+  "pecas": {
+    "lv_pessoa": {
+      "descricao": "a pessoa falando (o vídeo da narração naquele mesmo tempo), com a câmera aproximando; texto opcional por cima. É a base do vídeo quando a narração é um vídeo",
+      "dados": {
+        "texto": "até ~5 palavras (opcional; marque destaque com *palavra*)"
+      },
+      "obrigatorios": []
+    },
+    "lv_tipografia": {
+      "descricao": "tipografia cinética: as palavras entram uma a uma em duas fontes; as de destaque (*assim*) em outra fonte e cor; | quebra a linha",
+      "dados": {
+        "texto": "frase da fala, até ~8 palavras, ex.: pra *pensar*|o cérebro não *evoluiu*"
+      },
+      "obrigatorios": [
+        "texto"
+      ]
+    },
+    "lv_palavra": {
+      "descricao": "uma ou duas palavras soltas no meio da tela, letras espaçadas, entrando desfocadas",
+      "dados": {
+        "texto": "1 a 3 palavras"
+      },
+      "obrigatorios": [
+        "texto"
+      ]
+    },
+    "lv_neon": {
+      "descricao": "texto neon no escuro com faixa tracejada correndo; destaque (*assim*) brilha na cor de destaque. Para frase de impacto ou virada",
+      "dados": {
+        "texto": "até ~8 palavras, ex.: com certeza a *rodovia*|é mais *fácil*"
+      },
+      "obrigatorios": [
+        "texto"
+      ]
+    },
+    "lv_numero": {
+      "descricao": "número grande contando, com legenda",
+      "dados": {
+        "numero": "ex.: 86 bilhões",
+        "legenda": "até ~4 palavras (opcional)"
+      },
+      "obrigatorios": [
+        "numero"
+      ]
+    },
+    "lv_animal3d": {
+      "descricao": "cena 3D estilo \"3D Poly\":  animal animado num cenário low-poly (chão rachado, grama, pedras, morros, poças) com câmera SEMPRE em movimento. Varie muito: nunca a mesma camera duas cenas seguidas, alterne close e aberto, use camera sem animal (chao_sem_animal, ceu_sol_lua) como respiro e objeto3d para a metáfora literal da fala (ex.: “ar-condicionado” → objeto ou raio X; “cobra” → cobra). raiox mostra o corpo por dentro. Quando a fala cita um lugar (ex.: o Nordeste, o sertão), mostre o lugar: cenario sertao com camera afasta (sai do animal e sobe até mostrar a seca em volta), não só o nome na tela. Quando a fala explica uma parte do corpo (mãos, patas, orelhas, cabeça), use o close dessa parte + destaque nela, e deixe a cena durar a explicação inteira. Ilustre LITERALMENTE o que a fala diz, com contexto: carregar carga → carga=true; órgão → raiox + orgao; lugar → cenario + camera afasta. Nada sem motivo na fala (sem raio X, objeto ou efeito aleatório).",
+      "dados": {
+        "modelo3d": "o bicho do ELENCO do vídeo (pode faltar nas cameras sem animal)",
+        "camera": "lateral_seguindo|frente_baixa|atras|close_cabeca|close_maos|close_cascos|close_orelhas|close_chifres|close_costas|afasta|aerea|disparada|orbita|dupla|dupla_alto|chao_sem_animal|ceu_sol_lua (dupla = os dois personagens lado a lado, com companheiro)",
+        "hora": "dia|tarde|noite|dia_para_noite (padrão dia)",
+        "acao": "andar|galopar|comer|parado|pular|atacar|bater|sentar|olhar (padrão andar; só as que o bicho sabe fazer, ver ELENCO)",
+        "cenario": "deserto|sertao|campo|neve|serra_da_capivara ou QUALQUER lugar que a fala cite (ex.: polo_norte, pantano, floresta, praia, montanha): o chão desse lugar é baixado na hora e guardado (padrão deserto; sertao = caatinga na seca: chão rachado, árvores sem folha, mandacaru, caveira de boi, sem água)",
+        "terreno_busca": "(opcional, só para cenário novo) 2-4 palavras em inglês do chão desse lugar, ex.: polo_norte → snow ice",
+        "objeto3d": "coisa ou ideia da fala ao lado do animal (ou sozinha, sem animal): os objetos do ELENCO e pessoa|ferramentas|coroa|livro|lampada|ampulheta|capelo|pedra|castanha|tronco|cobra|bota|panela|fogo|gota|coracao",
+        "raiox": "true SÓ quando a fala explica um órgão por dentro (e sempre com orgao); nunca como efeito",
+        "rotulo": "1 a 3 palavras em amarelo inclinado (opcional, ex.: TANQUE DE RESERVA)",
+        "texto": "1 a 3 palavras no topo (opcional)",
+        "destaque": "maos|cascos|pernas|orelhas|cabeca|chifres|costas|pescoco|rabo|barriga (opcional): pinta de amarelo a própria parte do animal que a fala explica (achada na malha de qualquer animal); use junto com o close dessa parte (maos → close_maos, cascos → close_cascos, orelhas → close_orelhas, chifres → close_chifres, cupim/lombo → close_costas)",
+        "orgao": "coracao|cerebro|pulmao|estomago|intestino|ossos: o órgão que aparece no raio X, DENTRO do corpo, no lugar e no tamanho certos para o animal (o coração bate) (cerebro também para inteligência, pensar, esperteza)",
+        "carga": "true para o animal aparecer com carga no lombo (cangalha e sacos), quando a fala fala de carregar peso",
+        "filhote": "true para aparecer o filhote junto, quando a fala fala de filhote, jovem, bezerro ou mamar",
+        "pessoas": "true: 3 pessoas (pesquisadores) em vez de uma, com objeto3d pessoa (na camera chao_sem_animal elas ficam no meio do quadro, olhando para a câmera)",
+        "veste": "capelo|coroa: o bicho se transforma na metáfora da fala (ganha o acessório com brilho)",
+        "contador": "{\"valor\":3000,\"sufixo\":\"ANOS\"}: número da fala contando na tela (opcional)",
+        "companheiro": "id de OUTRO personagem animal do ELENCO ao lado do bicho da cena (o amigo, o rival, \"vocês\", \"os dois\"); a camera vira dupla. Cada um aparece com a cor dele do ELENCO",
+        "sinal": "=|≠|VS (opcional, com companheiro): sinal grande entre os dois — = mesma espécie/iguais, ≠ diferentes, VS rivais",
+        "efeito": "tinta|foto|gps (opcional): tinta = um balde vira em cima do bicho e a tinta muda a cor dele (\"mergulhado em tinta\"); foto = visor de câmera e clarão do disparo (foto, registro, documentaram; junte com objeto3d pessoa + pessoas para os pesquisadores fotografando); gps = pino de localização caindo em cima do bicho (e do companheiro) com a onda no chão (onde vive, achar, localizar)",
+        "cor_tinta": "(opcional, com efeito tinta) a cor que a tinta deixa, em hex; sem ele, a cor do personagem no ELENCO",
+        "mapa": "{\"regiao\":\"america_do_sul\",\"pinos\":[{\"rotulo\":\"PANTANAL\",\"lon\":-57,\"lat\":-18}]}: o continente se desenha na tela e os pinos de GPS caem nos lugares (lon/lat reais). Use quando a fala cita continente, país ou região (\"da América do Sul\", \"no Pantanal\", \"onde fica\")"
+      },
+      "obrigatorios": []
+    }
+  },
+  "enquadramento": {
+    "prioridade": [
+      "rosto",
+      "pessoa",
+      "centro"
+    ],
+    "zoom_minimo": 1,
+    "zoom_maximo": 1.35,
+    "permitir_borda": false,
+    "ampliacao_aviso": 2,
+    "vertical": {
+      "estilo": "preencher",
+      "usar_se_proporcao_menor_que": 1,
+      "desfoque": 0.44,
+      "opacidade_fundo": 0.6
+    },
+    "camera": {
+      "amostras_por_s": 5,
+      "parada_se_mover_menos_que": 0.08,
+      "suavizar_s": 0.8,
+      "velocidade_max": 0.35
+    }
+  }
+}

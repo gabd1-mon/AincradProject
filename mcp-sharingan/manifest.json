@@ -1,0 +1,48 @@
+{
+  "manifest_version": "0.3",
+  "name": "sharingan-video-editor",
+  "display_name": "SHARINGAN — Editor de Vídeo (Alpha)",
+  "version": "0.1.0",
+  "description": "Analisa referências de edição localmente, salva perfis de estilo, prepara briefings com aprovação explícita e renderiza cortes verticais no computador.",
+  "long_description": "Alpha local do SHARINGAN para Claude Desktop. Analisa metadados, cortes, silêncios e quadros-chave de vídeos usando FFmpeg; ajuda Claude a elaborar um perfil de edição e briefing; exige aprovação literal antes de renderizar. Esta versão não replica automaticamente todos os efeitos visuais de uma referência.",
+  "author": {
+    "name": "SHARINGAN (prototype)"
+  },
+  "license": "MIT",
+  "keywords": ["video", "editing", "shorts", "tiktok", "style", "local"],
+  "compatibility": {
+    "platforms": ["win32", "darwin", "linux"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"],
+      "env": {
+        "SHARINGAN_WORKSPACE": "${user_config.workspace}"
+      }
+    }
+  },
+  "user_config": {
+    "workspace": {
+      "type": "directory",
+      "title": "Pasta de trabalho do SHARINGAN",
+      "description": "A extensão só pode ler e gravar dentro desta pasta. Coloque nela vídeos, áudios e roteiros do projeto.",
+      "required": true,
+      "default": "${DOCUMENTS}/SHARINGAN"
+    }
+  },
+  "tools": [
+    {"name": "inspect_video", "description": "Analisa um vídeo local: duração, resolução, mudanças de cena, silêncios e até 8 quadros-chave. Só aceita arquivos dentro da pasta SHARINGAN configurada."},
+    {"name": "save_style", "description": "Salva um perfil de estilo estruturado para reutilização, com base na análise da referência e nas instruções do usuário."},
+    {"name": "create_briefing", "description": "Salva um briefing/linha do tempo em estado pendente. Não renderiza o vídeo."},
+    {"name": "approve_briefing", "description": "Aprova um briefing somente se o usuário digitar literalmente APROVAR."},
+    {"name": "render_video", "description": "Renderiza um vídeo vertical a partir dos cortes do briefing aprovado, usando FFmpeg local."},
+    {"name": "list_styles", "description": "Lista os perfis de estilo salvos na pasta de trabalho."}
+  ],
+  "tools_generated": false
+}

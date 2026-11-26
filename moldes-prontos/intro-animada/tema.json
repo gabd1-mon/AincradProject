@@ -1,0 +1,16 @@
+{
+  "descricao": "Intros de YouTube em ritmo rápido: texto cinético com neon e brilho sobre fundo escuro, telas de papel creme com tipografia mista e ícones, alternando com a pessoa na câmera. Tem legenda pequena da fala, ícones animados, cortes secos e vinheta forte.",
+  "fundo": "escuro",
+  "cor_fundo": "#080605",
+  "cor_texto": "#e4e0c1",
+  "cor_destaque": "#39d353",
+  "cor_legenda": "#ffffff",
+  "fonte": "Barlow",
+  "fonte_destaque": "Anton",
+  "destaque_italico": false,
+  "legenda": true,
+  "vinheta": 0.47,
+  "grao": 0.15,
+  "animacao_texto": "escala",
+  "zoom_pessoa": 1.1
+}

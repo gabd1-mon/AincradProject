@@ -1,0 +1,9 @@
+{
+  "nome": "cartoon-anos-30",
+  "origem": "pronto",
+  "regras": "- desenho animado antigo, preto e branco, estilo anos 1930\n- personagens de borracha (braços moles, pulinhos no ritmo da música)\n- grão de filme, riscos, vinheta e tremor de projetor\n- abre e fecha em íris (círculo)\n- música de fanfarra e efeitos de cartoon (boing, apito)\n- títulos em cartela de cinema mudo",
+  "codigo": "graficos/sharingan-reels/Estilos.tsx (Cartoon, Filme)",
+  "criado": "2026-10-28T00:00:00.000Z",
+  "atualizado": "2026-10-28T00:00:00.000Z",
+  "cinema": "cartoon-1930"
+}

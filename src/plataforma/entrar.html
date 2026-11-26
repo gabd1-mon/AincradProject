@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AINCRAD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --vermelho: #F5A524; --fundo: #0e0e10; --cartao: #18181c; --linha: #2a2a30; --texto: #f2f2f2; --suave: #9a9aa3; }
+  * { box-sizing: border-box; } [hidden] { display: none !important; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px; background: radial-gradient(circle at 50% 30%, #0f1d36, var(--fundo) 60%); color: var(--texto); font: 15px/1.45 Barlow, system-ui, sans-serif; }
+  main { width: 100%; max-width: 380px; background: var(--cartao); border: 1px solid var(--linha); border-radius: 14px; padding: 28px; text-align: center; }
+  .olho { width: 84px; height: 84px; }
+  .olho .tomoes { transform-origin: 50px 50px; animation: girar 6s linear infinite; }
+  @keyframes girar { to { transform: rotate(360deg); } }
+  h1 { margin: 6px 0 2px; font: 40px "Bebas Neue", sans-serif; letter-spacing: 3px; color: var(--vermelho); }
+  p { color: var(--suave); margin: 0 0 18px; }
+  input { width: 100%; background: #111114; border: 1px solid var(--linha); color: var(--texto); padding: 12px; border-radius: 8px; font: inherit; margin-bottom: 10px; text-align: center; }
+  #codigo { font: 28px "Bebas Neue", sans-serif; letter-spacing: 10px; }
+  button { width: 100%; background: var(--vermelho); color: #fff; border: 0; padding: 12px; border-radius: 8px; font: 700 15px Barlow, sans-serif; cursor: pointer; }
+  button:disabled { opacity: .5; }
+  .link { background: none; color: var(--suave); font-weight: 400; margin-top: 8px; }
+  .msg { min-height: 22px; margin-top: 10px; font-size: 14px; } .msg.erro { color: #ff7b7b; }
+  /* AINCRAD: céu noturno, vidro azulado e dourado */
+  :root { --vermelho: #f5a524; --fundo: #060a14; --cartao: rgba(14, 22, 40, .85); --linha: rgba(150, 195, 255, .2); --texto: #eef4ff; --suave: #8b9cba; }
+  body { background: radial-gradient(circle at 50% 22%, rgba(95, 180, 255, .22), transparent 55%), var(--fundo); }
+  main { border-color: var(--linha); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 20px 60px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(207, 230, 255, .25); }
+  .logo-castelo { width: 96px; height: 96px; filter: drop-shadow(0 0 14px rgba(95, 180, 255, .6)); animation: flutuar 5s ease-in-out infinite; }
+  @keyframes flutuar { 50% { transform: translateY(-5px); } }
+  h1 { font: 700 34px "Rajdhani", sans-serif; letter-spacing: .24em; color: transparent; background: linear-gradient(180deg, #fff, #9fd0ff); -webkit-background-clip: text; background-clip: text; }
+  input { background: rgba(4, 8, 18, .8); border-color: var(--linha); }
+  button { background: linear-gradient(180deg, #ffc252, #f09a12); color: #1c1203; }
+  .link { background: none; color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+  <svg class="logo-castelo" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="gCastelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#cfe6ff"/><stop offset="1" stop-color="#7fb8f0"/></linearGradient></defs><g fill="url(#gCastelo)"><path d="M50 3 L53.2 18 L46.8 18Z"/><path d="M46.0 18 L54.0 18 L57.6 23 L42.4 23Z"/><path d="M42.4 24 L57.6 24 L61.2 29 L38.8 29Z"/><path d="M38.8 30 L61.2 30 L64.8 35 L35.2 35Z"/><path d="M35.2 36 L64.8 36 L68.4 41 L31.6 41Z"/><path d="M31.6 42 L68.4 42 L72.0 47 L28.0 47Z"/><path d="M28.0 48 L72.0 48 L75.6 53 L24.4 53Z"/><path d="M5 55 L95 55 L91 58 L9 58Z"/><rect x="9" y="50" width="1.3" height="12"/><rect x="13" y="52" width="1.3" height="9"/><rect x="17" y="48" width="1.3" height="11"/><rect x="82" y="48" width="1.3" height="11"/><rect x="86" y="52" width="1.3" height="9"/><rect x="90" y="50" width="1.3" height="12"/><path d="M24 59 L76 59 L71 66 L66 64.5 L62 74 L57.5 71 L54.5 84 L50 97 L46.5 85 L43 73 L38.5 75.5 L34 66 L29 67.5Z"/></g></svg>
+  <h1>AINCRAD</h1>
+  <form id="passo1">
+    <p>Entre com o e-mail que você usou na compra.</p>
+    <input id="email" type="email" required placeholder="seu@email.com" autocomplete="email">
+    <button>Receber código</button>
+  </form>
+  <form id="passo2" hidden>
+    <p>Digite o código de 6 dígitos que chegou em <b id="paraEmail"></b>.</p>
+    <input id="codigo" inputmode="numeric" maxlength="6" required placeholder="000000" autocomplete="one-time-code">
+    <button>Entrar</button>
+    <button type="button" class="link" id="voltar">Trocar e-mail ou pedir outro código</button>
+  </form>
+  <div class="msg" id="msg"></div>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const aviso = (t, erro) => { $("#msg").textContent = t; $("#msg").className = "msg" + (erro ? " erro" : ""); };
+async function chamar(caminho, corpo, botao) {
+  botao.disabled = true;
+  try {
+    const r = await fetch(caminho, { method: "POST", body: JSON.stringify(corpo) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.erro ?? "não deu certo, tente de novo");
+    return j;
+  } finally { botao.disabled = false; }
+}
+$("#passo1").onsubmit = async (e) => {
+  e.preventDefault();
+  try {
+    const j = await chamar("/acesso/codigo", { email: $("#email").value }, e.submitter);
+    aviso(j.mensagem ?? "");
+    $("#paraEmail").textContent = $("#email").value;
+    $("#passo1").hidden = true; $("#passo2").hidden = false; $("#codigo").focus();
+  } catch (err) { aviso(err.message === "Failed to fetch" ? "sem conexão com o servidor de acesso" : err.message, true); }
+};
+$("#passo2").onsubmit = async (e) => {
+  e.preventDefault();
+  try { await chamar("/acesso/entrar", { email: $("#email").value, codigo: $("#codigo").value }, e.submitter); location.reload(); }
+  catch (err) { aviso(err.message, true); }
+};
+$("#voltar").onclick = () => { $("#passo2").hidden = true; $("#passo1").hidden = false; $("#codigo").value = ""; aviso(""); };
+</script>
+</body>
+</html>

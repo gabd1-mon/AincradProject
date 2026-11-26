@@ -1,0 +1,7 @@
+SHARINGAN — ASCII / CRT Terminal (short vertical)
+
+Narração: voz do narrador (narracao.mp3), usada sem cortes. Transcrição: faster-whisper (MIT).
+Fonte: VT323 — Peter Hull, SIL Open Font License 1.1 (fonts/OFL-VT323.txt).
+Trilha, foley e imagens: originais, sintetizados em código (numpy/numba, Canvas 2D, WebGL2).
+Motor de grade/CRT adaptado da biblioteca Lemo-Opuscar (estilo ascii-crt; core/post/crt.js).
+Thumbnail de exemplo, título e descrição mostrados na tela são fictícios.

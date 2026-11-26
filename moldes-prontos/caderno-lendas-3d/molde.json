@@ -1,0 +1,9 @@
+{
+  "nome": "caderno-lendas-3d",
+  "origem": "pronto",
+  "regras": "- vídeo 3D no Blender, tudo gerado em código (bonecos de figurinha com rosto 2D num mundo realista: capim, casas, rua de pedra, céu com nuvens)\n- corte a cada 1,2 a 3 s e câmera sempre em movimento (empurra, orbita, trilha, tremor de câmera na mão nos sustos)\n- uma imagem literal por frase; gancho com o assunto grande e em ação no 1º quadro\n- expressão do boneco muda a cada frase, na palavra exata (susto = braços pra cima e tremedeira; raiva = cabeça roxa)\n- todos os bonecos com braço visível e nunca parados\n- o clima conta a história: dia, depois fim de tarde no estranho, noite no segredo e no final\n- legenda de 1 palavra por vez (branca, grossa, y≈70%)\n- trilha emocional feita em código por clima de cena + whoosh nos cortes + impactos nas palavras fortes\n- final com pergunta ao espectador e o assunto espiando",
+  "codigo": "estilos-sharingan/caderno-lendas-3d (motor blender: kit.py + cenas.py + trilha.json + build.sh)",
+  "criado": "2026-11-05T00:00:00.000Z",
+  "atualizado": "2026-11-05T00:00:00.000Z",
+  "cinema": "caderno-lendas-3d"
+}

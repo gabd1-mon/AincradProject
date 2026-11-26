@@ -1,0 +1,44 @@
+{
+  "name": "sharingan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agente de edição para documentários de futebol. Etapa 1: medidor de estilo.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "medir": "node src/cli.ts medir",
+    "perfil": "node src/cli.ts perfil",
+    "comparar": "node src/cli.ts comparar",
+    "avaliar:refs": "node scripts/avaliar-refs.ts",
+    "test": "vitest run",
+    "tipos": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/opentype.js": "^1.3.10",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@remotion/bundler": "^4.0.536",
+    "@remotion/cli": "^4.0.536",
+    "@remotion/renderer": "^4.0.536",
+    "@remotion/three": "4.0.536",
+    "@types/three": "0.170.0",
+    "onnxruntime-node": "^1.30.0",
+    "opentype.js": "^2.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.536",
+    "three": "0.170.0",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "zod": "$zod"
+  }
+}

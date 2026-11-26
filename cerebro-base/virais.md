@@ -1,0 +1,15 @@
+- (cortes validados de GTA 6, 400 mil a 1,6 mi de views) Duração: a maioria tem 20 a 35 s; o de 58 s só segura porque a conversa é forte
+- Corte de streamer: streamer GRANDE na metade de cima (rosto fechado, fones e reação visíveis), jogo ou gameplay embaixo; facecam pequena num canto só quando o JOGO é o show
+- Legenda de 1 a 3 palavras em CAIXA ALTA, fonte grossa, branca com a palavra forte em amarelo, na divisa entre streamer e jogo; corte de fala sem legenda perde
+- Nas partes de fala, algo muda a cada 1,5 a 3 s: zoom-soco no rosto, rosto em tela cheia no pico, troca do que passa embaixo
+- Quando é só papo, embaixo passa um gameplay "satisfatório" (corrida, surf) para segurar o olho; é validado nos cortes de 1 mi
+- Fecho com punchline: rosto em tela cheia reagindo ou clipe curto de reação, e o vídeo acaba; nada de terminar com o streamer parado
+- Momento visual absurdo do jogo (física, detalhe realista) viraliza num take só de ~22 s, sem cortes, com legenda palavra por palavra grande no topo do jogo
+- Rótulo curto (3 a 5 palavras) numa tarja vermelha pequena na divisa diz o assunto ("GTA 5 COM FÍSICA REALISTA") em vez de headline gigante
+- Gancho no primeiro segundo: já começa no meio da fala ou da ação forte; quem viraliza mostra do que se trata em 0,3 s
+- Mostre o jogo cedo: aos 3 s a pessoa já tem que ver gameplay ou o motivo do corte
+- Título: nome do jogo no começo, CAIXA ALTA, pergunta ou promessa curiosa, 2 ou 3 emojis no fim (😱😱😱 / 😂😂😂)
+- Áudio alto e limpo, perto de -13/-14 LUFS; a voz do streamer manda, o jogo fica por baixo
+- Pegar carona em material oficial (trailer, anúncio da Rockstar) no dia em que sai atrai muito mais views
+- Tire da tela o chat, QR codes e overlays poluídos da live; não leem no celular e roubam atenção
+- Tema polêmico com número chocante: mostre o número já no primeiro segundo

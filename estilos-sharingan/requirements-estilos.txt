@@ -1,0 +1,16 @@
+numpy
+scipy
+soundfile
+soxr
+numba
+pedalboard
+pyloudnorm
+librosa
+matplotlib
+fonttools
+scikit-image
+opencv-python
+rembg
+onnxruntime
+faster-whisper
+av<19

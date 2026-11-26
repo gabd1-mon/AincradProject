@@ -1,0 +1,81 @@
+{
+  "nome": "reels-dinamico",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- Alterna a pessoa falando com inserts de motion de 1 a 3 s, em um corte a cada ~2 s, sem deixar a mesma imagem parada.\n- Telas escuras roxo/preto com ícones e pictogramas neon (verde-limão, rosa) que brilham, ilustrando cada ideia da fala (gráfico de crescimento, play, pasta, seta).\n- Texto principal em sans itálico negrito branco, com a palavra-chave maior e colorida (verde neon ou rosa) e brilho; números e títulos aparecem com escala e pop.\n- Transições variadas: telas e cards 3D em perspectiva que deslizam e giram, whip, flash branco, desfoque de movimento e barras que passam; às vezes surge um fundo claro para dar contraste.\n- Legenda pequena e centralizada embaixo, palavra a palavra, em branco; a pessoa leva zoom leve e punch-in nos cortes, com vinheta e correção de cor quente/saturada.\n- O ritmo rápido com um motion novo a cada frase mantém a atenção e ilustra o que é dito.\n- A paleta escura com neon verde dá identidade forte e boa legibilidade.\n- A variedade de transições evita repetição e dá sensação de produção premium.\n- A legenda curta reforça a fala sem competir com o texto de impacto.\n- evitar: Repetir a mesma transição ou deixar um plano da pessoa ou um motion parado por mais de 3 s.\n- evitar: Usar muitas cores de destaque fora do verde neon, rosa e branco, ou fundos claros em excesso.\n- evitar: Colocar texto ou ícones fora da área segura vertical, ou cobrir o rosto da pessoa.\n- evitar: Texto de impacto longo e pequeno demais, ou animações lentas que quebram o ritmo.",
+  "aprendido": {
+    "faz": [
+      "Alterna a pessoa falando com inserts de motion de 1 a 3 s, em um corte a cada ~2 s, sem deixar a mesma imagem parada.",
+      "Telas escuras roxo/preto com ícones e pictogramas neon (verde-limão, rosa) que brilham, ilustrando cada ideia da fala (gráfico de crescimento, play, pasta, seta).",
+      "Texto principal em sans itálico negrito branco, com a palavra-chave maior e colorida (verde neon ou rosa) e brilho; números e títulos aparecem com escala e pop.",
+      "Transições variadas: telas e cards 3D em perspectiva que deslizam e giram, whip, flash branco, desfoque de movimento e barras que passam; às vezes surge um fundo claro para dar contraste.",
+      "Legenda pequena e centralizada embaixo, palavra a palavra, em branco; a pessoa leva zoom leve e punch-in nos cortes, com vinheta e correção de cor quente/saturada."
+    ],
+    "acerta": [
+      "O ritmo rápido com um motion novo a cada frase mantém a atenção e ilustra o que é dito.",
+      "A paleta escura com neon verde dá identidade forte e boa legibilidade.",
+      "A variedade de transições evita repetição e dá sensação de produção premium.",
+      "A legenda curta reforça a fala sem competir com o texto de impacto."
+    ],
+    "evitar": [
+      "Repetir a mesma transição ou deixar um plano da pessoa ou um motion parado por mais de 3 s.",
+      "Usar muitas cores de destaque fora do verde neon, rosa e branco, ou fundos claros em excesso.",
+      "Colocar texto ou ícones fora da área segura vertical, ou cobrir o rosto da pessoa.",
+      "Texto de impacto longo e pequeno demais, ou animações lentas que quebram o ritmo."
+    ]
+  },
+  "codigo": "graficos/moldes/livre (kit universal + tema.json)",
+  "referencias": [
+    {
+      "formato": "1080x1920",
+      "duracao_s": 68.435,
+      "cortes_por_min": 35.95,
+      "plano_mediana_s": 1.4,
+      "brilho": 87
+    },
+    {
+      "formato": "1080x1920",
+      "duracao_s": 34.567,
+      "cortes_por_min": 13.89,
+      "plano_mediana_s": 2.57,
+      "brilho": 66
+    },
+    {
+      "formato": "1080x1920",
+      "duracao_s": 41.133,
+      "cortes_por_min": 27.71,
+      "plano_mediana_s": 1.63,
+      "brilho": 74
+    },
+    {
+      "formato": "1080x1920",
+      "duracao_s": 26.283,
+      "cortes_por_min": 27.39,
+      "plano_mediana_s": 1.97,
+      "brilho": 66
+    },
+    {
+      "formato": "1080x1920",
+      "duracao_s": 39.533,
+      "cortes_por_min": 22.77,
+      "plano_mediana_s": 2.05,
+      "brilho": 109
+    },
+    {
+      "formato": "1080x1920",
+      "duracao_s": 42.833,
+      "cortes_por_min": 39.22,
+      "plano_mediana_s": 0.37,
+      "brilho": 96
+    },
+    {
+      "formato": "1080x1920",
+      "duracao_s": 58.267,
+      "cortes_por_min": 13.39,
+      "plano_mediana_s": 4.1,
+      "brilho": 142
+    }
+  ],
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-10-29T00:00:00.000Z"
+}

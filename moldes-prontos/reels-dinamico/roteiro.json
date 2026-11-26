@@ -1,0 +1,61 @@
+{
+  "molde": "reels-dinamico",
+  "fonte": "Googling Coldmango - Mango Short.mp4",
+  "duracao_s": 25.8,
+  "palavras_por_s": 3.2,
+  "frases": {
+    "total": 5,
+    "segundos_media": 4.8,
+    "palavras_media": 15.4
+  },
+  "gancho": {
+    "texto": "I'm going to google myself, let's see what happens when I type cold mango, cold mango age,",
+    "ate_s": 5
+  },
+  "blocos": [
+    {
+      "nome": "Gancho",
+      "funcao": "Propõe pesquisar o próprio nome no Google e cria curiosidade sobre o resultado",
+      "de_s": 0,
+      "ate_s": 5,
+      "frases": 1
+    },
+    {
+      "nome": "Prova",
+      "funcao": "Mostra o primeiro resultado (idade) e reage com humor autodepreciativo sobre ser o melhor gamer",
+      "de_s": 5.3,
+      "ate_s": 13.4,
+      "frases": 1
+    },
+    {
+      "nome": "Virada",
+      "funcao": "Segunda pesquisa sobre namorada/esposa expõe resultados constrangedores",
+      "de_s": 13.8,
+      "ate_s": 21.6,
+      "frases": 1
+    },
+    {
+      "nome": "Clímax",
+      "funcao": "Negação seca e rápida, o punchline da piada",
+      "de_s": 22,
+      "ate_s": 22.3,
+      "frases": 1
+    },
+    {
+      "nome": "Fechamento",
+      "funcao": "Desiste de se pesquisar, encerrando a piada em loop sem pedir ação",
+      "de_s": 23,
+      "ate_s": 25.8,
+      "frases": 1
+    }
+  ],
+  "virada": {
+    "texto": "absolutely, alright, let's try, does cold mango, does cold mango have a girlfriend, does cold mango have a wife, why are these the first results,",
+    "em_s": 13.8,
+    "parte": 0.53
+  },
+  "chamada": null,
+  "tom": "bem-humorado, autodepreciativo e conversacional, em 1ª pessoa, com reações rápidas",
+  "formula": "propõe pesquisar a si mesmo → lê resultado e reage com humildade fingida → segunda pesquisa mais constrangedora → negação seca como punchline → promete nunca mais fazer",
+  "criado": "2026-10-29T21:06:11.349Z"
+}

@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "plataforma",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "src/cli.ts",
+        "plataforma"
+      ],
+      "port": 4777
+    },
+    {
+      "name": "plataforma-4778",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "src/cli.ts",
+        "plataforma",
+        "4778"
+      ],
+      "port": 4778
+    },
+    {
+      "name": "plataforma-4779",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "src/cli.ts",
+        "plataforma",
+        "4779"
+      ],
+      "port": 4779
+    }
+  ]
+}

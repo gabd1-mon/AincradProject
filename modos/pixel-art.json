@@ -1,0 +1,41 @@
+{
+  "nome": "pixel-art",
+  "descricao": "Molde pixel art do SHARINGAN: tudo como videogame de 8 bits (cenário de fase, ninja em pixel, fonte pixelada, sons de 8 bits). Nada de outro estilo.",
+  "formato": { "largura": 1080, "altura": 1920, "fps": 30 },
+  "perfil_estilo": null,
+  "perfil_canal": null,
+  "composicao": "pixel-art",
+  "trilhas": "pixel/trilhas",
+  "avaliacao": {
+    "lufs": -14,
+    "lufs_tolerancia": 1,
+    "pico_max_dbtp": -1,
+    "ampliacao_max": 2.5,
+    "graficos_por_min": [10, 45],
+    "efeitos_por_min": [0, 40],
+    "transicoes_por_min": [6, 40],
+    "max_plano_clipe_s": 3
+  },
+  "graficos": {
+    "modelos": ["px_titulo", "px_dialogo", "px_heroi", "px_icone", "px_barra", "px_placar", "px_inscreva", "px_numero"]
+  },
+  "pecas": {
+    "px_titulo": { "descricao": "título grande em fonte pixelada caindo do céu e quicando, sobre o cenário da fase (abertura, frase de impacto)", "dados": { "texto": "até ~4 palavras", "cenario": "dia | noite | rosa (opcional)" }, "obrigatorios": ["texto"] },
+    "px_dialogo": { "descricao": "caixa de diálogo de RPG com o texto sendo digitado e o ninja acenando em cima (explicação, frase mais longa)", "dados": { "texto": "a frase (até ~12 palavras)", "nome": "quem fala, curto (opcional)", "cenario": "dia | noite | rosa (opcional)" }, "obrigatorios": ["texto"] },
+    "px_heroi": { "descricao": "o ninja do canal em pixel: corre com o cenário rolando, pula batendo no bloco ? (sai moeda), acena ou comemora", "dados": { "acao": "corre | pula | acena | comemora", "texto": "até ~4 palavras (opcional)", "cenario": "dia | noite | rosa (opcional)" }, "obrigatorios": ["acao"] },
+    "px_icone": { "descricao": "ícone gigante com estouro de faíscas (like = coracao, favorito = estrela, dinheiro = moeda, notificação = sino, vitória = trofeu, rapidez = raio)", "dados": { "icone": "coracao | estrela | moeda | sino | trofeu | raio", "texto": "até ~4 palavras (opcional)" }, "obrigatorios": ["icone"] },
+    "px_barra": { "descricao": "barra de vida/XP enchendo em blocos até o valor; 100 = LEVEL UP!", "dados": { "texto": "até ~5 palavras", "valor": "0 a 100", "rotulo": "HP | XP | MP (opcional)" }, "obrigatorios": ["valor"] },
+    "px_placar": { "descricao": "tabela HIGH SCORE (comparar, ranking)", "dados": { "titulo": "opcional", "itens": "[{\"nome\":\"...\",\"valor\":123}] até 6" }, "obrigatorios": ["itens"] },
+    "px_inscreva": { "descricao": "chamada para se inscrever: a mãozinha clica no botão, vira INSCRITO e o sino toca", "dados": { "texto": "texto do botão (opcional, padrão INSCREVA-SE)", "depois": "texto depois do clique (opcional)" }, "obrigatorios": [] },
+    "px_numero": { "descricao": "número contando como placar de videogame, com moedas subindo", "dados": { "numero": "o número (ex.: 2.908)", "legenda": "até ~4 palavras (opcional)" }, "obrigatorios": ["numero"] }
+  },
+  "enquadramento": {
+    "prioridade": ["rosto", "pessoa", "centro"],
+    "zoom_minimo": 1.0,
+    "zoom_maximo": 1.35,
+    "permitir_borda": false,
+    "ampliacao_aviso": 2.0,
+    "vertical": { "estilo": "preencher", "usar_se_proporcao_menor_que": 1.0, "desfoque": 0.44, "opacidade_fundo": 0.6 },
+    "camera": { "amostras_por_s": 5, "parada_se_mover_menos_que": 0.08, "suavizar_s": 0.8, "velocidade_max": 0.35 }
+  }
+}

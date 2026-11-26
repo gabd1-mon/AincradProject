@@ -1,0 +1,55 @@
+AINCRAD - editor de vídeo com IA, no seu computador
+=======================================================
+
+O que vem aqui
+- O painel do AINCRAD (abre no navegador): Vídeos, Cortes de live, Moldes, Ideias, Roteiro, Uploads e IA.
+- skills-claude/: as skills que deixam o seu Claude bom em vídeo, motion, roteiro (inclusive o /laestro) e análise.
+- mcp-sharingan/: o conector do AINCRAD para o Claude Code.
+- Código aberto (licença MIT, arquivo LICENSE): mude o que quiser.
+
+Precisa de
+- Windows 10/11 ou Mac.
+- Claude Code instalado e logado (https://claude.com/claude-code). A IA do AINCRAD usa a sua conta do Claude.
+- Uns 10 GB livres. Placa NVIDIA deixa a transcrição bem mais rápida (sem ela também funciona).
+
+Instalar (uma vez) - não precisa ter nada instalado antes
+- Windows: clique duas vezes em "Instalar AINCRAD.bat".
+- Mac: clique duas vezes em "Abrir AINCRAD.command" (na primeira vez ele instala sozinho).
+Antes de instalar, o AINCRAD faz uma varredura do computador e mostra o que já tem e o que falta (Node, FFmpeg,
+yt-dlp, uv, Git, Claude Code, espaço no disco, internet e placa de vídeo). Depois instala só o que falta: no Windows
+pelo winget e, se não der, baixa a versão portátil direto do site oficial para dentro da pasta do AINCRAD (não
+precisa ser administrador). No Mac, pelo Homebrew (se não tiver, instala o Homebrew também: o Mac pede a sua senha).
+Também instala as bibliotecas, os modelos, copia as skills para o seu Claude e liga o conector. Pode rodar de novo.
+Se você clicar direto em "Abrir AINCRAD" sem instalar, ele percebe e instala sozinho antes de abrir.
+Depois de instalar o Claude Code, abra o terminal, digite claude e entre na sua conta (uma vez).
+
+Abrir
+- Windows: clique duas vezes em "Abrir AINCRAD.bat".
+- Mac: clique duas vezes em "Abrir AINCRAD.command".
+O painel abre em http://localhost:4777. Deixe a janela preta aberta enquanto usa.
+
+Cortes de live (aba Cortes)
+1. Crie uma live e cole o link (YouTube, Twitch, Kick...) ou solte o arquivo do vídeo.
+2. Diga quantos verticais e quantos longos quer, e a duração.
+3. Marque que momentos procurar (euforia, morte no jogo, tiroteio...) ou escreva o que quer.
+4. Escolha um ou mais moldes e clique em Gerar cortes.
+No topo da aba fica o show: enquanto gera, o ninja analisa a live (setas nos picos e na câmera do streamer), corta os
+momentos da tira de filme e monta cada vídeo do zero num celular na tela, até o vídeo final tocar. "▶ Ver o show" repete
+tudo, e "▶ Ver montagem" em cada vídeo mostra só ele. Embaixo, a live inteira com a onda de empolgação e os cortes. No editor, "▶ Ver a IA montar" mostra a timeline se
+montando sozinha.
+Em "Que parte da live", escolha a live toda ou só uma parte (ex.: do minuto 30:00 ao 45:00).
+Confira a caixa verde da câmera do streamer; se não pegar certinho, arraste na imagem para redesenhar.
+Nos vídeos prontos:
+- Clique na headline em cima do vídeo, escreva e aperte Enter.
+- "Editar à mão" abre o editor (estilo Premiere): prévia ao vivo e linha do tempo com faixas de Vídeo, Textos,
+  Legenda e Áudio. Corte no cursor (C), arraste as pontas dos clipes, mude a ordem, a velocidade (0,25x a 4x) e o
+  volume de cada clipe; ponha quantos textos quiser (arraste na prévia para o lugar, mude fonte, cor, tarja e tempo);
+  corrija cada palavra da legenda; ponha efeitos e músicas do AINCRAD ou os seus. Ctrl+Z desfaz.
+  Camadas como no CapCut: clique na câmera do streamer ou no jogo, na prévia, para selecionar; arraste para mover,
+  puxe uma ponta para mudar o tamanho; Shift + clique seleciona mais de uma (ou um texto junto) e elas andam juntas.
+  Delete esconde a camada; "Voltar ao molde" desfaz.
+  "Salvar e montar" faz o vídeo final em alta, igual à prévia.
+- "O que mudar?": peça o ajuste para a IA em palavras.
+Seus vídeos satisfatórios: envie em "Meus vídeos satisfatórios" e escolha no molde ou no editor de cada corte.
+Crie o molde do seu canal no fim da aba.
+Use lives de quem libera cortes.

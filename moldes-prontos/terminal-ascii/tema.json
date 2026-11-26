@@ -1,0 +1,16 @@
+{
+  "descricao": "Terminal de computador antigo: tela preta com texto verde brilhante em fonte mono, linhas digitadas com cursor piscando, letreiro em blocos, barra de progresso, linhas de varredura e cantos escuros.",
+  "fundo": "escuro",
+  "cor_fundo": "#020804",
+  "cor_texto": "#39ff7a",
+  "cor_destaque": "#39ff7a",
+  "cor_legenda": "#39ff7a",
+  "fonte": "Arial",
+  "fonte_destaque": "Impact",
+  "destaque_italico": false,
+  "legenda": true,
+  "vinheta": 0.8,
+  "grao": 0.3,
+  "animacao_texto": "digita",
+  "zoom_pessoa": 1
+}

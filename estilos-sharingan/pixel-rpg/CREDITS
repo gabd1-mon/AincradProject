@@ -1,0 +1,10 @@
+CREDITS — SHARINGAN (Pixel RPG)
+
+Narração: narracao.mp3 — gravação do próprio autor (narrador / Dudxz).
+Imagem: 100% desenhada em código neste projeto (personagens, cenários, interface, fonte em pixel com acentos).
+  A fonte em pixel e o motor de framebuffer indexado partem do demo "pixel-rpg" da biblioteca Lemo-Opuscar
+  (github.com/lemomo-ai/lemo-opuscar, licença no LICENSE da biblioteca), adaptados para 180×320 e português.
+Paleta: ENDESGA-32 (paleta livre de Endesga, uso livre) + cores próprias do Mascote (roxo) e da lâmpada (ouro).
+Música e efeitos: sintetizados neste projeto (chiptune original: pulso, triângulo, wavetable, ruído LFSR). Sem samples de terceiros.
+Transcrição para legendas: faster-whisper (MIT).
+Ferramentas de render: Lemo-Opuscar core (headless Chromium, ffmpeg).

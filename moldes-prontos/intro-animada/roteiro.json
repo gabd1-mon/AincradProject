@@ -1,0 +1,43 @@
+{
+  "molde": "intro-animada",
+  "fonte": "intro mango twitter.mp4",
+  "duracao_s": 13.3,
+  "palavras_por_s": 3.8,
+  "frases": {
+    "total": 3,
+    "segundos_media": 4.4,
+    "palavras_media": 16.7
+  },
+  "gancho": {
+    "texto": "Hoje eu estou playing Steeler Brain Rod, e eu vou de R $0 a R $100 bilionário, usando apenas 1 Brain Rod.",
+    "ate_s": 6.4
+  },
+  "blocos": [
+    {
+      "nome": "Gancho",
+      "funcao": "Apresenta o desafio central: sair de R$0 a R$100 bilhões usando apenas um Brain Rod",
+      "de_s": 0,
+      "ate_s": 6.4,
+      "frases": 1
+    },
+    {
+      "nome": "Regras",
+      "funcao": "Impõe restrições (sem Robux, apenas 1 hora) para aumentar a tensão e o desafio",
+      "de_s": 6.5,
+      "ate_s": 10.6,
+      "frases": 1
+    },
+    {
+      "nome": "Chamada à ação",
+      "funcao": "Corta a introdução e convida o espectador a começar e ver se é possível",
+      "de_s": 10.6,
+      "ate_s": 13.3,
+      "frases": 1
+    }
+  ],
+  "virada": null,
+  "chamada": null,
+  "tom": "animado, direto e de desafio, em 1ª pessoa, com urgência",
+  "formula": "desafio extremo (de zero a meta absurda) → restrições que dificultam → sem enrolação, vamos começar e ver se dá",
+  "criado": "2026-10-29T21:06:27.102Z"
+}

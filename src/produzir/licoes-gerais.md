@@ -1,0 +1,17 @@
+LIÇÕES DE TODOS OS MOLDES (erros que a pessoa já apontou; valem para qualquer molde)
+- Troque de cena só no fim de uma frase (depois de ponto, ! ou ?). Nunca corte uma ideia no meio ("seu pelo é escuro e...").
+- Ritmo calmo o bastante para entender: uma imagem por segundo cansa e não passa a mensagem. Cada cena dura pelo menos 2 s (o molde pode pedir mais) e no máximo 8 s.
+- Tudo com contexto: ilustre literalmente o que a fala diz naquele trecho. Nada de efeito sem motivo (raio X, objeto, glitch, clarão, palavra solta aleatória).
+- A ação do personagem segue a fala: correr/galopar só quando a fala fala de correr, fugir ou velocidade; "enfrenta o calor", "anda por terrenos" é andar firme, não fugir.
+- Quando a fala explica alguma coisa (uma parte, um número, um lugar), a cena fica nela até a explicação acabar, de perto e com destaque.
+- Lugar citado (cidade, região, país) aparece como lugar, não só como nome na tela.
+- Transições discretas (corte ou zoom). Clarão, glitch e efeitos fortes só na virada principal do vídeo.
+- Legenda de uma palavra por vez (palavra curta vai junto da seguinte: "o jumento", "de descanso"), dentro da área segura.
+- Destaque e objeto de metáfora só quando a fala nomeia a parte ou a coisa. Nada de círculo, anel ou bola solta: a referência marca com close, rótulo e um efeito natural (calor, poeira).
+- Respeite as regras do molde acima de tudo: o vídeo segue o molde, nada mais.
+- Siga o TRATAMENTO: o vídeo tem arco (gancho, desenvolvimento, virada, clímax, CTA), o final ecoa a abertura e as batidas caem na palavra certa. A música para meio segundo antes do clímax.
+- Duas cenas seguidas nunca repetem câmera nem ação; a 2ª cena da mesma ideia muda o ponto de vista (como nas referências).
+- Som por ação (chifrada na briga, zumbido no raio X, pop no rótulo, impacto no clímax). Nada de som de passos.
+- A imagem conta a frase sem o áudio: a cena mostra a AÇÃO e o CONTEXTO da frase (quem, fazendo o quê, com quem, onde), não só o personagem andando com outra câmera. "Raro" mostra a raridade, "pesquisadores documentaram" mostra os pesquisadores, "da América do Sul" mostra o mapa.
+- O personagem tem a cara que a fala dá a ele em TODAS as cenas (cervo PRETO é escuro sempre; o amigo castanho é castanho). Quando a fala compara ou fala "vocês", "os dois", os dois aparecem juntos.
+- A história continua de uma cena para a outra: quem apareceu antes (o amigo, a tinta, os pesquisadores) segue no contexto até a fala mudar de assunto.

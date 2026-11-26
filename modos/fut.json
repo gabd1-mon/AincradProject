@@ -1,0 +1,39 @@
+{
+  "nome": "fut",
+  "descricao": "Documentário de futebol no estilo documentário de futebol: 16:9, ritmo rápido, imagem sempre cheia e o jogador no centro.",
+  "formato": { "largura": 1920, "altura": 1080, "fps": 30 },
+  "perfil_estilo": "perfis/fut-v0.json",
+  "perfil_canal": "perfis/canal-fut.json",
+  "avaliacao": {
+    "lufs": -14,
+    "lufs_tolerancia": 1,
+    "pico_max_dbtp": -1,
+    "ampliacao_max": 2.5,
+    "graficos_por_min": [4, 14],
+    "efeitos_por_min": [8, 30],
+    "transicoes_por_min": [6, 30],
+    "max_plano_clipe_s": 3
+  },
+  "graficos": {
+    "modelos": ["maquina_de_escrever", "numero_grande", "nome_gigante", "quadro_vermelho", "print_materia", "placar", "ranking", "trofeus", "foto", "recorte", "palavra_impacto", "mapa", "lado_a_lado", "ilustracao"]
+  },
+  "enquadramento": {
+    "prioridade": ["rosto", "bola", "pessoa", "centro"],
+    "zoom_minimo": 1.0,
+    "zoom_maximo": 1.35,
+    "permitir_borda": false,
+    "ampliacao_aviso": 2.0,
+    "vertical": {
+      "estilo": "desfoque",
+      "usar_se_proporcao_menor_que": 1.0,
+      "desfoque": 0.44,
+      "opacidade_fundo": 0.6
+    },
+    "camera": {
+      "amostras_por_s": 5,
+      "parada_se_mover_menos_que": 0.08,
+      "suavizar_s": 0.8,
+      "velocidade_max": 0.35
+    }
+  }
+}

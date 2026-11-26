@@ -1,0 +1,18 @@
+SHARINGAN — CARTOON 1930 — créditos de terceiros
+
+Narração: voz do próprio narrador (narracao.mp3), usada como está.
+Transcrição com tempos por palavra: faster-whisper (MIT).
+
+Fontes (Google Fonts, SIL Open Font License 1.1 — licenças em fonts/OFL-*.txt):
+- Shrikhand — Jonny Pinhorn
+- Limelight — Eben Sorkin
+- IM Fell English SC — Igino Marini
+
+Instrumentos amostrados: VS Chamber Orchestra: Community Edition (Versilian Studios), CC0 1.0
+(trompete, trompete com surdina, trombone, tuba, clarinete, piano de armário, caixa, bumbo, prato, claves, cowbell),
+tocados por core/audio/sampler.py da biblioteca Lemo-Opuscar.
+
+Música: composição original (tema sincopado em Fá maior, 120 BPM) escrita em audio.py.
+Efeitos sonoros: sintetizados em código (audio.py).
+Desenhos, personagem (o Mascote) e cenários: originais, feitos em código (Canvas 2D).
+Técnica de desenho (traço de nanquim constante, line boil, película) adaptada do estilo "1930s Rubber Hose Cartoon" da biblioteca Lemo-Opuscar.

@@ -1,0 +1,41 @@
+{
+  "nome": "apple-glass",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- vidro líquido: bolha ou cartão de vidro que o dedo arrasta pela tela, aumentando e entortando o que passa embaixo, esticando com a velocidade e voltando com mola\n- fundo claro com manchas de cor vivas atrás de cartões translúcidos (estilo ajustes do celular)\n- botões e chaves que ligam quando o vidro chega neles\n- Cada ideia da fala vira um único emoji ou ícone Apple centralizado sobre fundo branco, que entra com pop de escala e troca a cada 2 a 5 s.\n- Elementos de interface do iOS ilustram conceitos: toggles Safe/Unsafe, botão Sent, pasta, ícone de configurações, calendário com números rolando e blur de movimento.\n- Alguns planos fecham em zoom enorme no objeto (aperto de mãos, banco, coluna), alternando com planos pequenos e arejados.\n- Paleta quase toda branca, com acentos dourados dos emojis, verde e vermelho de interface; nenhuma vinheta ou grão.\n- Poucos elementos por quadro, e quando há mais de um eles se combinam (mãos com dinheiro, mapa dos EUA, notas flutuando).\n- Metáfora visual direta: o emoji certo aparece exatamente na palavra falada, e a leitura é instantânea.\n- O fundo branco limpo e o ritmo de troca constante mantêm o olhar atento e o visual consistente.\n- Interfaces de iOS animadas (toggle, botão, calendário) dão sensação de produto e de movimento.\n- A variação de escala entre ícone pequeno e zoom total quebra a monotonia.\n- evitar: Poluir o quadro com muitos elementos, fundo colorido ou sombras pesadas que quebram o visual limpo.\n- evitar: Misturar estilos de ícone (flat, 3D, realista) ou usar imagens que não sejam emojis ou ícones Apple.\n- evitar: Manter o mesmo ícone parado por muito tempo, ou usar texto grande, vinheta e grão.\n- evitar: Usar ícones que não correspondem à fala ou animações lentas e sem pop.",
+  "aprendido": {
+    "faz": [
+      "Cada ideia da fala vira um único emoji ou ícone Apple centralizado sobre fundo branco, que entra com pop de escala e troca a cada 2 a 5 s.",
+      "Elementos de interface do iOS ilustram conceitos: toggles Safe/Unsafe, botão Sent, pasta, ícone de configurações, calendário com números rolando e blur de movimento.",
+      "Alguns planos fecham em zoom enorme no objeto (aperto de mãos, banco, coluna), alternando com planos pequenos e arejados.",
+      "Paleta quase toda branca, com acentos dourados dos emojis, verde e vermelho de interface; nenhuma vinheta ou grão.",
+      "Poucos elementos por quadro, e quando há mais de um eles se combinam (mãos com dinheiro, mapa dos EUA, notas flutuando)."
+    ],
+    "acerta": [
+      "Metáfora visual direta: o emoji certo aparece exatamente na palavra falada, e a leitura é instantânea.",
+      "O fundo branco limpo e o ritmo de troca constante mantêm o olhar atento e o visual consistente.",
+      "Interfaces de iOS animadas (toggle, botão, calendário) dão sensação de produto e de movimento.",
+      "A variação de escala entre ícone pequeno e zoom total quebra a monotonia."
+    ],
+    "evitar": [
+      "Poluir o quadro com muitos elementos, fundo colorido ou sombras pesadas que quebram o visual limpo.",
+      "Misturar estilos de ícone (flat, 3D, realista) ou usar imagens que não sejam emojis ou ícones Apple.",
+      "Manter o mesmo ícone parado por muito tempo, ou usar texto grande, vinheta e grão.",
+      "Usar ícones que não correspondem à fala ou animações lentas e sem pop."
+    ]
+  },
+  "codigo": "graficos/previas/Previas.tsx (AppleGlass); na montagem, kit universal + tema.json",
+  "referencias": [
+    {
+      "formato": "1080x1920",
+      "duracao_s": 58.45,
+      "cortes_por_min": 7.19,
+      "plano_mediana_s": 4.81,
+      "brilho": 239
+    }
+  ],
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-10-29T00:00:00.000Z",
+  "previa_alem_do_kit": "a bolha de vidro arrastada e a tela de ajustes ainda não são peças do kit",
+  "cinema": "aurora-glass"
+}

@@ -1,0 +1,7 @@
+*.sh text eol=lf
+# scripts do Mac precisam de fim de linha LF (com CRLF o Mac não roda)
+*.sh text eol=lf
+*.command text eol=lf
+# scripts do Windows
+*.bat text eol=crlf
+*.ps1 text eol=crlf

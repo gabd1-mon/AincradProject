@@ -1,0 +1,46 @@
+{
+  "nome": "documentario-dossie",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- Mapas vetoriais planos (Brasil, mundo) pintam regiões de vermelho e amarelo, com efeito de tinta escorrendo, e a câmera dá zoom nas áreas.\n- Fotos P&B com fita adesiva, recortes de jornal com trecho marcado em amarelo, fichas e faturas entram como colagem sobre o fundo escuro.\n- Carimbos vermelhos inclinados (NÃO FECHA, MAQUIAGEM, PAGO), X vermelho, relógio, moeda e ponto de interrogação em amarelo reforçam cada ideia.\n- Legenda pequena em serifa centralizada embaixo, com a palavra-chave em itálico, e etiquetas amarelas curtas sob cada objeto.\n- Troca de cena a cada 2 s, com novo elemento acumulando na tela. Paleta fechada em preto, off-white, vermelho e amarelo.\n- Um objeto visual novo a cada 2 s ilustra literalmente a fala e mantém a atenção.\n- A paleta restrita e o contraste forte dão cara de dossiê e clareza imediata.\n- O papel colado, os carimbos e os dados em destaque dão peso de prova e de investigação.\n- evitar: Usar mais cores além de vermelho e amarelo, ou fundo claro e limpo.\n- evitar: Deixar um mesmo infográfico parado por mais de 3 s ou entupir a tela de texto.\n- evitar: Usar fonte sem serifa, animações de texto exageradas ou emojis.\n- evitar: Colocar elementos fora da área segura ou legendas grandes que cobrem a imagem.",
+  "aprendido": {
+    "faz": [
+      "Mapas vetoriais planos (Brasil, mundo) pintam regiões de vermelho e amarelo, com efeito de tinta escorrendo, e a câmera dá zoom nas áreas.",
+      "Fotos P&B com fita adesiva, recortes de jornal com trecho marcado em amarelo, fichas e faturas entram como colagem sobre o fundo escuro.",
+      "Carimbos vermelhos inclinados (NÃO FECHA, MAQUIAGEM, PAGO), X vermelho, relógio, moeda e ponto de interrogação em amarelo reforçam cada ideia.",
+      "Legenda pequena em serifa centralizada embaixo, com a palavra-chave em itálico, e etiquetas amarelas curtas sob cada objeto.",
+      "Troca de cena a cada 2 s, com novo elemento acumulando na tela. Paleta fechada em preto, off-white, vermelho e amarelo."
+    ],
+    "acerta": [
+      "Um objeto visual novo a cada 2 s ilustra literalmente a fala e mantém a atenção.",
+      "A paleta restrita e o contraste forte dão cara de dossiê e clareza imediata.",
+      "O papel colado, os carimbos e os dados em destaque dão peso de prova e de investigação."
+    ],
+    "evitar": [
+      "Usar mais cores além de vermelho e amarelo, ou fundo claro e limpo.",
+      "Deixar um mesmo infográfico parado por mais de 3 s ou entupir a tela de texto.",
+      "Usar fonte sem serifa, animações de texto exageradas ou emojis.",
+      "Colocar elementos fora da área segura ou legendas grandes que cobrem a imagem."
+    ]
+  },
+  "codigo": "graficos/previas/Previas.tsx (Dossie); na montagem, kit universal + tema.json",
+  "previa_alem_do_kit": "mapa que pinta e escorre, foto com fita, recorte de jornal e carimbo ainda não são peças do kit",
+  "referencias": [
+    {
+      "formato": "1024x576",
+      "duracao_s": 538.369,
+      "cortes_por_min": 5.02,
+      "plano_mediana_s": 9.08,
+      "brilho": 54
+    },
+    {
+      "formato": "1920x1080",
+      "duracao_s": 12.933,
+      "cortes_por_min": 13.92,
+      "plano_mediana_s": 2.93,
+      "brilho": 96
+    }
+  ],
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-10-29T00:00:00.000Z"
+}

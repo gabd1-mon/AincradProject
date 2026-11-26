@@ -1,0 +1,17 @@
+{
+  "descricao": "Animação 3D low-poly vertical de um burro no sertão, com legenda de uma palavra por vez em branco e negrito no rodapé, rótulos curtos amarelos inclinados, câmera dinâmica com motion blur, corpo em raio-X azul translúcido e ciclo dia/noite.",
+  "fundo": "cor",
+  "cor_fundo": "#c6a886",
+  "cor_texto": "#ffffff",
+  "cor_destaque": "#f5c518",
+  "cor_legenda": "#ffffff",
+  "fonte": "Barlow",
+  "fonte_destaque": "Barlow",
+  "destaque_italico": false,
+  "legenda": true,
+  "vinheta": 0.1,
+  "grao": 0.05,
+  "animacao_texto": "escala",
+  "zoom_pessoa": 1.2,
+  "legenda_palavra": true
+}

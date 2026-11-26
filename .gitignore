@@ -1,0 +1,74 @@
+node_modules/
+# ferramentas portáteis e a marca de instalado (feitas pelo instalador em cada PC)
+.ferramentas/
+.instalado
+# músicas baixadas da biblioteca sem direito autoral do YouTube (src/cortes/biblioteca.ts)
+musicas-youtube/
+# app do Google embutido no pacote (sai do .contas/apps.json no empacotar)
+src/uploads/app-padrao.json
+# vídeos e materiais de terceiros: ficam só nesta máquina
+REFS/
+_entrada/
+estudo/repos/
+*.zip
+# saídas geradas
+testes/.fixtures/
+resultados/medidas/
+# quadros de vídeos de terceiros
+resultados/conferencia/
+# modelos de detecção: baixar com node scripts/baixar-modelos.ts
+modelos/*.onnx
+modelos/rembg/
+# saídas do enquadramento
+resultados/enquadrar/
+.cache/
+ajudantes-py/.venv/
+projetos/
+graficos/public/tmp/
+/moldes/
+.acesso/
+
+# modelos 3D baixados sob demanda (src/modelos3d/catalogo.json)
+graficos/public/modelos/*.glb
+
+# música do anúncio: sai de node scripts/gerar-musica-promo.ts
+graficos/public/promo/
+
+# transcrição da fala das referências (conteúdo de terceiros): fica só na máquina
+moldes-prontos/*/medida/fala.json
+dist/
+.sharingan/
+
+# chave privada do passe do porteiro (segredo)
+porteiro/.chave-privada.txt
+# configuração local (pasta dos projetos)
+sharingan.json
+.cache-plataforma.log
+
+# contas das redes (tokens do login) e fila de publicação: só nesta máquina
+.contas/
+
+# ideias de vídeos da pessoa (aba Ideias)
+/ideias.json
+
+# temporarios locais
+.temp/
+estilos-sharingan/*/frames/
+estilos-sharingan/*/tex/
+estilos-sharingan/*/__pycache__/
+
+# moldes de cortes do canal da pessoa (aba Cortes) e v�deos satisfat�rios dela
+/moldes-cortes/
+/satisfatorios/
+/audios/
+/cenas/
+/musicas/
+
+# material de divulgação e manifesto gerado pelo empacotar
+instagram/
+instagram-aincrad/
+landing-aincrad/
+ebook-aincrad/
+/manifesto.json
+__pycache__/
+.claude/settings.local.json

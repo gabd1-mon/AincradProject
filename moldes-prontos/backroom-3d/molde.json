@@ -1,0 +1,9 @@
+{
+  "nome": "backroom-3d",
+  "origem": "pronto",
+  "regras": "- cenário 3D de corredor infinito (backrooms): paredes amarelas, luz fluorescente piscando\n- câmera em primeira pessoa andando e virando\n- clima de mistério e terror leve\n- zumbido de lâmpada, ruído e estática nas transições\n- glitch e apagão entre as cenas\n- textos curtos, como legenda de found footage",
+  "codigo": "graficos/sharingan-reels/Backroom.tsx",
+  "criado": "2026-10-28T00:00:00.000Z",
+  "atualizado": "2026-10-28T00:00:00.000Z",
+  "cinema": "backrooms"
+}

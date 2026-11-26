@@ -1,0 +1,13 @@
+SHARINGAN — BACKROOMS (Fita 01) · créditos de terceiros
+
+Narração: voz do narrador (narracao.mp3), material do próprio autor.
+Transcrição com tempo por palavra: faster-whisper (MIT).
+
+Fontes (SIL Open Font License 1.1), baixadas de github.com/google/fonts (ofl/):
+- IBM Plex Mono (Medium, SemiBold)
+- IBM Plex Sans (variável)
+- IBM Plex Sans Condensed (SemiBold, Bold)
+
+Imagem: tudo gerado em código (three.js, MIT) — sem fotos, vídeos de estoque ou imagens externas.
+Som: tudo sintetizado em código (numpy/scipy) — zumbido, foley e a música de espera são originais deste filme; nenhuma amostra externa.
+Ferramentas de render/mux: biblioteca Lemo-Opuscar (core/), Playwright/Chromium, ffmpeg.

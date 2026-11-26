@@ -1,0 +1,16 @@
+{
+  "descricao": "Reels de fala para a câmera com cortes rápidos para motions 3D em fundo escuro roxo/preto com ícones neon verde-limão, telas de busca em perspectiva, pastas e cards flutuando, texto de impacto em branco com palavra destacada, legenda pequena embaixo, vinheta leve e brilho neon.",
+  "fundo": "escuro",
+  "cor_fundo": "#131214",
+  "cor_texto": "#ffffff",
+  "cor_destaque": "#7CFF8A",
+  "cor_legenda": "#ffffff",
+  "fonte": "Barlow",
+  "fonte_destaque": "Barlow",
+  "destaque_italico": true,
+  "legenda": true,
+  "vinheta": 0.3,
+  "grao": 0.2,
+  "animacao_texto": "escala",
+  "zoom_pessoa": 1.15
+}

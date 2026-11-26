@@ -1,0 +1,8 @@
+{
+  "nome": "documentario-mapa-antigo",
+  "origem": "pronto",
+  "regras": "- clima de documentário: papel envelhecido, mapa antigo, tons sépia\n- rotas e linhas se desenhando no mapa, carimbos e marcadores\n- números e datas grandes com contagem\n- gráficos simples que crescem na tela\n- câmera lenta passeando pelo mapa (aproximação e panorâmica)\n- trilha épica ou de suspense, voz em destaque",
+  "codigo": "graficos/sharingan-reels/Estilos.tsx (Doc)",
+  "criado": "2026-10-28T00:00:00.000Z",
+  "atualizado": "2026-10-28T00:00:00.000Z"
+}

@@ -1,0 +1,52 @@
+{
+ "bpm": 160,
+ "acordes": [
+  [
+   0,
+   "M"
+  ],
+  [
+   9,
+   "7"
+  ],
+  [
+   2,
+   "7"
+  ],
+  [
+   7,
+   "7"
+  ]
+ ],
+ "camadas": [
+  [
+   "tuba",
+   "baixo",
+   "R.......5.......",
+   0.45
+  ],
+  [
+   "piano_velho",
+   "acorde",
+   "....x.......x...",
+   0.3
+  ],
+  [
+   "clarinete",
+   "melodia",
+   "4.5.6.4.3...2.3.",
+   0.22,
+   12
+  ],
+  [
+   "bloco",
+   "perc",
+   "x...x...x...x...",
+   0.1
+  ]
+ ],
+ "swing": 0.3,
+ "tom": 48,
+ "eco": 0.2,
+ "filtro": "highpass=f=200,lowpass=f=4500,acompressor=threshold=-18dB:ratio=3"
+}

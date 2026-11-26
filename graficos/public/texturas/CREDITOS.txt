@@ -1,0 +1,5 @@
+Texturas CC0 (domínio público) do Poly Haven, https://polyhaven.com
+deserto: aerial_sand
+campo: sparse_grass
+sertao: mud_cracked_dry_03
+neve: snow_02

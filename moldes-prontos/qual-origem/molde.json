@@ -1,0 +1,9 @@
+{
+  "nome": "qual-origem",
+  "origem": "pronto",
+  "regras": "- página de Instagram QUAL ORIGEM (Reels 9:16, 60-90 s): origem e lendas de cidades, nomes, costumes e coisas, PT-BR, tom dark/curioso\n- tudo desenhado em código num caderno pautado (traço de lápis que ferve a 12 quadros/s), cores chapadas simples; nada de foto real\n- uma ideia por cena, corte a cada 2 a 5 s, desenho grande e centralizado, leitura em 1 segundo\n- cada cena desenha o que a fala diz (mapa, personagem, bicho, objeto); nunca repetir na cena o texto da legenda\n- professor simpático (careca, óculos, gravata-borboleta) só na virada, no susto e na pergunta final\n- legenda palavra a palavra com marca-texto verde-limão e palavras-chave em vermelho, dentro da zona segura do TikTok/Instagram\n- trilha dark de piano que abaixa na voz + efeitos: whoosh nos cortes, pop, chocalho, boom, crescer/encolher\n- final com pergunta e cartões SIM / NÃO para comentar",
+  "codigo": "estilos-sharingan/caderno-lendas (motor canvas: motor.js + cenas.js + build.sh)",
+  "criado": "2026-10-31T00:00:00.000Z",
+  "atualizado": "2026-10-31T00:00:00.000Z",
+  "cinema": "caderno-lendas"
+}

@@ -1,0 +1,2 @@
+estilo=elementar-1930
+referencia=C:\Users\paulo\Genie\ESTILOS\elementar-1930

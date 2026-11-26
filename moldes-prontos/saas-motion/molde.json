@@ -1,0 +1,11 @@
+{
+  "nome": "saas-motion",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- fundo branco ou cinza bem claro, grade suave e um brilho azul desfocado que se mexe devagar\n- texto em sans semibold escuro, entrando letra a letra com desfoque e subindo\n- toda animação sai rápida e freia longo (curva 100/30 do After Effects), com motion blur\n- câmera 3D que aproxima e centraliza; cartões de interface entram girando de lado\n- cursor que viaja em curva até o botão, encolhe no clique e dispara a próxima animação\n- barras, gráfico de linha e aviso de sucesso fecham a cena\n- evitar: fundo escuro, cores demais (uma cor de destaque só), movimento linear sem freio, texto grande demais",
+  "codigo": "graficos/previas/Previas.tsx (SaaS); na montagem, kit universal + tema.json",
+  "previa_alem_do_kit": "interface, cursor e painel ainda não são peças do kit",
+  "fonte": "tutorial de SaaS motion graphics no After Effects (só a legenda foi lida)",
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-10-29T00:00:00.000Z"
+}

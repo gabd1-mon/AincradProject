@@ -1,0 +1,38 @@
+{
+  "polo_norte": {
+    "id": "snow_01",
+    "fonte": "https://polyhaven.com/a/snow_01 (CC0)",
+    "cor": "#bab7b8",
+    "busca": "snow ice"
+  },
+  "fazenda": {
+    "id": "farm_soil",
+    "fonte": "https://polyhaven.com/a/farm_soil (CC0)",
+    "cor": "#593f28",
+    "busca": "farm soil"
+  },
+  "floresta": {
+    "id": "leaves_forest_ground",
+    "fonte": "https://polyhaven.com/a/leaves_forest_ground (CC0)",
+    "cor": "#745630",
+    "busca": "forest ground leaves"
+  },
+  "serra_da_capivara": {
+    "id": "red_sandstone_pavement",
+    "fonte": "https://polyhaven.com/a/red_sandstone_pavement (CC0)",
+    "cor": "#68594c",
+    "busca": "serra capivara red sandstone cliffs"
+  },
+  "pantano": {
+    "id": "aerial_mud_1",
+    "fonte": "https://polyhaven.com/a/aerial_mud_1 (CC0)",
+    "cor": "#3f3736",
+    "busca": "mud swamp wetland"
+  },
+  "rio_sao_francisco": {
+    "id": "mud_cracked_dry_riverbed_002",
+    "fonte": "https://polyhaven.com/a/mud_cracked_dry_riverbed_002 (CC0)",
+    "cor": "#907761",
+    "busca": "rio sao francisco river sand bank"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "nome": "caderno-de-sombra",
+  "descricao": "Canal dark Caderno de Sombra: vídeo sem rosto, na vertical 9:16, fundo escuro, texto e número grande em destaque, com a trilha sombria. Sem pessoa nem animal 3D: o que aparece é só o que a narração diz.",
+  "formato": { "largura": 1080, "altura": 1920, "fps": 30 },
+  "perfil_estilo": null,
+  "perfil_canal": "perfis/canal-caderno-de-sombra.json",
+  "composicao": "estilo-livre",
+  "trilhas": "trilhas",
+  "avaliacao": {
+    "lufs": -14,
+    "lufs_tolerancia": 1,
+    "pico_max_dbtp": -1,
+    "ampliacao_max": 2.5,
+    "graficos_por_min": [4, 30],
+    "efeitos_por_min": [0, 30],
+    "transicoes_por_min": [4, 30],
+    "max_plano_clipe_s": 3
+  },
+  "graficos": {
+    "modelos": ["lv_tipografia", "lv_palavra", "lv_neon", "lv_numero"]
+  },
+  "pecas": {
+    "lv_tipografia": {
+      "descricao": "tipografia cinética: as palavras entram uma a uma; as de destaque (*assim*) em outra cor; | quebra a linha. Para a frase da narração",
+      "dados": {
+        "texto": "frase da fala, até ~8 palavras, ex.: pra *pensar*|o cérebro não *evoluiu*"
+      },
+      "obrigatorios": ["texto"]
+    },
+    "lv_palavra": {
+      "descricao": "uma ou duas palavras soltas no meio da tela, letras espaçadas, entrando desfocadas. Para a palavra que pesa na narração",
+      "dados": {
+        "texto": "1 a 3 palavras"
+      },
+      "obrigatorios": ["texto"]
+    },
+    "lv_neon": {
+      "descricao": "texto neon no escuro com faixa tracejada correndo; destaque (*assim*) brilha na cor de destaque. Para frase de impacto, virada ou pergunta",
+      "dados": {
+        "texto": "até ~8 palavras, ex.: ninguém *percebeu* o que estava ali"
+      },
+      "obrigatorios": ["texto"]
+    },
+    "lv_numero": {
+      "descricao": "número grande contando, com legenda. Para data, quantidade ou medida citada na narração",
+      "dados": {
+        "numero": "ex.: 86 bilhões",
+        "legenda": "até ~4 palavras (opcional)"
+      },
+      "obrigatorios": ["numero"]
+    }
+  },
+  "enquadramento": {
+    "prioridade": ["centro"],
+    "zoom_minimo": 1,
+    "zoom_maximo": 1.35,
+    "permitir_borda": false,
+    "ampliacao_aviso": 2,
+    "vertical": {
+      "estilo": "preencher",
+      "usar_se_proporcao_menor_que": 1,
+      "desfoque": 0.44,
+      "opacidade_fundo": 0.6
+    },
+    "camera": {
+      "amostras_por_s": 5,
+      "parada_se_mover_menos_que": 0.08,
+      "suavizar_s": 0.8,
+      "velocidade_max": 0.35
+    }
+  }
+}

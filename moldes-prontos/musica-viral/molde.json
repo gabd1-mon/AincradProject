@@ -1,0 +1,9 @@
+{
+  "nome": "musica-viral",
+  "origem": "pronto",
+  "regras": "- clipe de música vertical (Reels/TikTok 1080x1920): só o áudio vem de fora, tudo desenhado em código no Remotion\n- conta a história da letra frase a frase: uma cena por frase (~1,2 s), cortada na batida\n- câmera se mexe em toda batida do grave (soco, inclinação, grua, chicote, contra-plongée) com tremor nas batidas fortes\n- passagens de cena alternadas: chicote horizontal, mergulho (zoom) e chicote vertical, com borrão de movimento\n- letra palavra a palavra no tempo da transcrição; palavras-chave em dourado; texto pequeno e no alto, sem tapar a cena\n- tudo o que se lê dentro da área segura (x 60–940, y 250–1470)\n- antes de montar: transcrever a música (tempo das palavras), tirar as batidas do grave (batida.json) e mostrar rascunhos de 3 estilos como imagem\n- nunca o mesmo movimento ou passagem duas vezes seguidas",
+  "codigo": "graficos/musica-viral (Atalhos.tsx: câmera na batida, passagens e versos; batida.json: pulso do grave a 30 quadros/s)",
+  "formato": "1080x1920",
+  "criado": "2026-11-01T00:00:00.000Z",
+  "atualizado": "2026-11-04T00:00:00.000Z"
+}

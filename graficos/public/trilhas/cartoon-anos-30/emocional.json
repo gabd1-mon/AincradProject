@@ -1,0 +1,46 @@
+{
+ "bpm": 90,
+ "acordes": [
+  [
+   0,
+   "m"
+  ],
+  [
+   8,
+   "M"
+  ],
+  [
+   3,
+   "M"
+  ],
+  [
+   10,
+   "M"
+  ]
+ ],
+ "camadas": [
+  [
+   "piano_velho",
+   "arpejo",
+   "0...1...2...1...",
+   0.3
+  ],
+  [
+   "clarinete",
+   "melodia",
+   "4-------3-------",
+   0.25,
+   12
+  ],
+  [
+   "tuba",
+   "baixo",
+   "R.......5.......",
+   0.3
+  ]
+ ],
+ "swing": 0.25,
+ "tom": 48,
+ "eco": 0.2,
+ "filtro": "highpass=f=200,lowpass=f=4500,acompressor=threshold=-18dB:ratio=3"
+}

@@ -1,0 +1,68 @@
+{
+  "molde": "apple-glass",
+  "fonte": "Haw 11 - Finalizado.mp4",
+  "duracao_s": 58.1,
+  "palavras_por_s": 4.1,
+  "frases": {
+    "total": 20,
+    "segundos_media": 2.7,
+    "palavras_media": 11.1
+  },
+  "gancho": {
+    "texto": "The United States is bankrupt, at least that's what people think when they hear the country is borrowing money.",
+    "ate_s": 4.2
+  },
+  "blocos": [
+    {
+      "nome": "Gancho",
+      "funcao": "Afirma o mito de que os EUA estão falidos por pedirem dinheiro emprestado e questiona o que isso significa",
+      "de_s": 0,
+      "ate_s": 5.3,
+      "frases": 2
+    },
+    {
+      "nome": "Contexto",
+      "funcao": "Explica que o endividamento é parte do desenho do sistema",
+      "de_s": 5.4,
+      "ate_s": 8.8,
+      "frases": 2
+    },
+    {
+      "nome": "Explicação",
+      "funcao": "Mostra o mecanismo do título do tesouro: empresta agora, recebe de volta com juros",
+      "de_s": 8.9,
+      "ate_s": 23.9,
+      "frases": 6
+    },
+    {
+      "nome": "Funcionamento",
+      "funcao": "Detalha o uso do dinheiro, o vencimento e os prazos dos títulos",
+      "de_s": 24.2,
+      "ate_s": 36.7,
+      "frases": 3
+    },
+    {
+      "nome": "Quem compra",
+      "funcao": "Lista os compradores dos títulos",
+      "de_s": 36.8,
+      "ate_s": 43.4,
+      "frases": 1
+    },
+    {
+      "nome": "Revelação",
+      "funcao": "Explica por que compram: investimento considerado seguro, base de segurança do sistema financeiro global",
+      "de_s": 43.6,
+      "ate_s": 58.1,
+      "frases": 6
+    }
+  ],
+  "virada": {
+    "texto": "They borrow money because the system was created to work this way.",
+    "em_s": 5.4,
+    "parte": 0.09
+  },
+  "chamada": null,
+  "tom": "didático e calmo, tranquilizador, desmistificador, com inclusão ('você e eu')",
+  "formula": "mito alarmista → pergunta que desmonta → mecanismo em passos simples → quem participa → por que é seguro → pergunta retórica que fecha o gancho",
+  "criado": "2026-10-29T21:05:53.052Z"
+}

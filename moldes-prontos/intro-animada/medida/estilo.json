@@ -1,0 +1,141 @@
+{
+  "versao": 1,
+  "ferramenta": "travinhaeditai-medir",
+  "medido_em": "2026-10-29T13:50:45.035Z",
+  "ficha": {
+    "duracao_s": 13.78,
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 29.97,
+    "fps_variavel": false,
+    "codec_video": "h264",
+    "tem_audio": true,
+    "codec_audio": "aac"
+  },
+  "imagem": {
+    "amostras": 28,
+    "amostras_por_s": 2,
+    "bordas": {
+      "cheio": 0.893,
+      "pilar": 0,
+      "tarja": 0,
+      "janela": 0,
+      "borda_parcial": 0,
+      "flutuante": 0,
+      "fundo_escuro": 0.107,
+      "preto": 0
+    },
+    "com_borda_preta": 0,
+    "trechos_com_borda": [],
+    "vinheta_razao": 0.467,
+    "saturacao_media": 0.338,
+    "brilho_medio": 73.1,
+    "paleta": [
+      {
+        "hex": "#080605",
+        "parcela": 0.304
+      },
+      {
+        "hex": "#211913",
+        "parcela": 0.228
+      },
+      {
+        "hex": "#e4e0c1",
+        "parcela": 0.137
+      },
+      {
+        "hex": "#6e6451",
+        "parcela": 0.128
+      },
+      {
+        "hex": "#553c2c",
+        "parcela": 0.106
+      },
+      {
+        "hex": "#ae9a7d",
+        "parcela": 0.097
+      }
+    ],
+    "matizes": [
+      {
+        "de_grau": 0,
+        "parcela": 0.056
+      },
+      {
+        "de_grau": 30,
+        "parcela": 0.014
+      },
+      {
+        "de_grau": 60,
+        "parcela": 0.001
+      },
+      {
+        "de_grau": 90,
+        "parcela": 0.014
+      },
+      {
+        "de_grau": 120,
+        "parcela": 0.006
+      },
+      {
+        "de_grau": 150,
+        "parcela": 0
+      },
+      {
+        "de_grau": 180,
+        "parcela": 0.001
+      },
+      {
+        "de_grau": 210,
+        "parcela": 0
+      },
+      {
+        "de_grau": 240,
+        "parcela": 0
+      },
+      {
+        "de_grau": 270,
+        "parcela": 0
+      },
+      {
+        "de_grau": 300,
+        "parcela": 0
+      },
+      {
+        "de_grau": 330,
+        "parcela": 0.016
+      }
+    ],
+    "vermelho": 0.072
+  },
+  "audio": {
+    "lufs_integrado": -17.09,
+    "pico_real_dbtp": 0.09,
+    "lra": 1.7
+  },
+  "limites": [
+    "Fusão, fade e transição de vários quadros não contam como corte nem como mudança.",
+    "Cor medida em vídeo comprimido é aproximada.",
+    "Legenda, texto na tela, música e efeitos sonoros ainda não são medidos (próximas etapas)."
+  ],
+  "ritmo": {
+    "fps_analise": 30,
+    "cortes": 7,
+    "cortes_por_min": 30.48,
+    "plano_medio_s": 1.72,
+    "plano_mediana_s": 1.61,
+    "plano_p10_s": 0.15,
+    "plano_p90_s": 3,
+    "faixas": {
+      "ate_1s": 0.25,
+      "de_1_a_2s": 0.5,
+      "de_2_a_4s": 0.125,
+      "de_4_a_8s": 0.125,
+      "acima_8s": 0
+    },
+    "mudancas": 1,
+    "mudancas_por_min": 4.35,
+    "trocas_por_min": 34.83,
+    "maior_trecho_sem_troca_s": 4.87
+  }
+}

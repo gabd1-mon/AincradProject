@@ -1,0 +1,58 @@
+{
+  "nome": "intro-animada",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- Palavras-chave entram em texto cinético com escala, desfoque de movimento e brilho neon verde, vermelho ou amarelo sobre fundo quase preto.\n- Alterna telas escuras com telas de papel creme (#e4e0c1), onde a tipografia mistura tamanhos e pesos, com destaque em vinho, e ícones como relógio e boneco.\n- Intercala a pessoa falando para a câmera com cartelas, logos e grades de cartas com '?', que revelam o tema da vez.\n- Corta a cada ~1,6 s, com legenda pequena branca embaixo, botões e cursores animados, e fundo com textura e vinheta.\n- O ritmo de um corte a cada ~1,6 s e a troca constante entre motion e rosto mantêm a atenção.\n- O contraste entre fundo escuro e neon dá destaque à palavra principal.\n- Os ícones literais (relógio, dinheiro, '?') ilustram a fala na hora.\n- evitar: Telas paradas por mais de 2–3 s sem movimento ou corte.\n- evitar: Misturar neon e papel sem lógica, ou usar mais de 2 cores de destaque por cena.\n- evitar: Texto pequeno ou fora da área segura, e legenda que cobre o rosto ou o motion.\n- evitar: Deixar o fundo limpo e sem vinheta ou textura, o que tira o ar de intro produzida.",
+  "aprendido": {
+    "faz": [
+      "Palavras-chave entram em texto cinético com escala, desfoque de movimento e brilho neon verde, vermelho ou amarelo sobre fundo quase preto.",
+      "Alterna telas escuras com telas de papel creme (#e4e0c1), onde a tipografia mistura tamanhos e pesos, com destaque em vinho, e ícones como relógio e boneco.",
+      "Intercala a pessoa falando para a câmera com cartelas, logos e grades de cartas com '?', que revelam o tema da vez.",
+      "Corta a cada ~1,6 s, com legenda pequena branca embaixo, botões e cursores animados, e fundo com textura e vinheta."
+    ],
+    "acerta": [
+      "O ritmo de um corte a cada ~1,6 s e a troca constante entre motion e rosto mantêm a atenção.",
+      "O contraste entre fundo escuro e neon dá destaque à palavra principal.",
+      "Os ícones literais (relógio, dinheiro, '?') ilustram a fala na hora."
+    ],
+    "evitar": [
+      "Telas paradas por mais de 2–3 s sem movimento ou corte.",
+      "Misturar neon e papel sem lógica, ou usar mais de 2 cores de destaque por cena.",
+      "Texto pequeno ou fora da área segura, e legenda que cobre o rosto ou o motion.",
+      "Deixar o fundo limpo e sem vinheta ou textura, o que tira o ar de intro produzida."
+    ]
+  },
+  "codigo": "graficos/moldes/livre (kit universal + tema.json)",
+  "referencias": [
+    {
+      "formato": "1920x1080",
+      "duracao_s": 18.367,
+      "cortes_por_min": 29.4,
+      "plano_mediana_s": 1.17,
+      "brilho": 40
+    },
+    {
+      "formato": "1920x1080",
+      "duracao_s": 13.78,
+      "cortes_por_min": 30.48,
+      "plano_mediana_s": 1.61,
+      "brilho": 73
+    },
+    {
+      "formato": "1920x1080",
+      "duracao_s": 20.383,
+      "cortes_por_min": 55.93,
+      "plano_mediana_s": 0.92,
+      "brilho": 89
+    },
+    {
+      "formato": "1920x1080",
+      "duracao_s": 12.467,
+      "cortes_por_min": 43.31,
+      "plano_mediana_s": 0.51,
+      "brilho": 39
+    }
+  ],
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-10-29T00:00:00.000Z"
+}

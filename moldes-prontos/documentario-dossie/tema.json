@@ -1,0 +1,16 @@
+{
+  "descricao": "Documentário em infográfico sobre fundo escuro quase preto: mapas planos que se preenchem de vermelho e amarelo, fotos P&B coladas com fita, recortes de jornal com marca-texto amarelo e carimbos vermelhos. A legenda pequena em serifa fica embaixo, e as peças entram em cortes secos com pequenos movimentos de câmera. O acabamento tem vinheta leve e textura de papel.",
+  "fundo": "escuro",
+  "cor_fundo": "#151514",
+  "cor_texto": "#e9e5de",
+  "cor_destaque": "#f2c230",
+  "cor_legenda": "#a7a097",
+  "fonte": "Georgia",
+  "fonte_destaque": "Georgia",
+  "destaque_italico": true,
+  "legenda": true,
+  "vinheta": 0.3,
+  "grao": 0.25,
+  "animacao_texto": "sobe",
+  "zoom_pessoa": 1.05
+}

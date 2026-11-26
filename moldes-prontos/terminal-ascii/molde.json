@@ -1,0 +1,12 @@
+{
+  "nome": "terminal-ascii",
+  "origem": "pronto",
+  "modo": "livre",
+  "regras": "- tela preta de monitor antigo, texto verde brilhante em fonte mono, com brilho em volta\n- tudo entra digitado, com cursor em bloco piscando\n- títulos em letreiro de blocos (ASCII), palavra de destaque em verde cheio com texto preto\n- barras de progresso [####....] e linhas de status [ OK ]\n- linhas de varredura, faixa clara que desce e cantos escuros (tubo de TV)\n- evitar: cores além do verde, fonte com serifa, transições suaves de vídeo moderno",
+  "codigo": "graficos/previas/Previas.tsx (Terminal); na montagem, kit universal + tema.json",
+  "previa_alem_do_kit": "letreiro em blocos e barra de progresso ainda não são peças do kit",
+  "fonte": "gênero (sem vídeo de referência)",
+  "criado": "2026-10-29T00:00:00.000Z",
+  "atualizado": "2026-10-29T00:00:00.000Z",
+  "cinema": "ascii-crt"
+}

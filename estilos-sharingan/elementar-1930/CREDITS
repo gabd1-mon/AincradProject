@@ -1,0 +1,23 @@
+ELEMENTAR — "A cobra vai fumar" (FEB / Monte Castelo) — créditos de terceiros
+
+Narração: áudio enviado pelo cliente (narracao.mp3), usado como está.
+Transcrição com tempos por palavra: faster-whisper (MIT).
+
+Referências visuais (só para desenhar os cenários, nenhuma foto aparece no vídeo) — Wikimedia Commons:
+- "Soldados da FEB no segundo assalto da batalha de Monte Castelo"
+- "Baltalha de monte castelo"
+- "Força Expedicionária Brasileira - Soldados da Força Expedicionária Brasileira na Itália (1) e (2)"
+- "Monumento alla FEB - Monte Castello, Gaggio Montano (BO)"
+- "Brazilian Expeditionary Forces insignia (smoking snake).svg"
+
+Fontes (Google Fonts, SIL Open Font License 1.1 — licenças em fonts/OFL-*.txt):
+- Shrikhand — Jonny Pinhorn
+- Limelight — Eben Sorkin
+- IM Fell English SC — Igino Marini
+
+Instrumentos amostrados: VS Chamber Orchestra: Community Edition (Versilian Studios), CC0 1.0,
+tocados por core/audio/sampler.py da biblioteca Lemo-Opuscar.
+Música: composição original (audio.py). Efeitos sonoros: sintetizados em código (audio.py).
+Desenhos, personagens e cenários: originais, feitos em código (Canvas 2D).
+Técnica de desenho (traço de nanquim constante, line boil, película) adaptada do estilo "1930s Rubber Hose Cartoon" da biblioteca Lemo-Opuscar.
+Logo: ELEMENTAR PREPARATÓRIO (do cliente).
